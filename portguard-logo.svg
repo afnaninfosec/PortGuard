@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">PortGuard</title>
+  <desc id="desc">A blue shield with a network port barrier and the PortGuard wordmark.</desc>
+  <defs>
+    <linearGradient id="shield" x1="45" y1="30" x2="250" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="86" y1="100" x2="213" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A5F3FC"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <filter id="shadow" x="24" y="10" width="248" height="278" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#0F172A" flood-opacity=".18"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <path d="M148 26 238 59v70c0 61-36 109-90 145-54-36-90-84-90-145V59l90-33Z" fill="url(#shield)"/>
+    <path d="M148 43 223 71v58c0 51-29 91-75 124-46-33-75-73-75-124V71l75-28Z" fill="#0B1830" fill-opacity=".94"/>
+
+    <g fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+      <path d="M91 105h39m-39 44h39m-39 44h39"/>
+      <path d="M166 105h35m-35 44h35m-35 44h35"/>
+    </g>
+    <g fill="#E0F2FE">
+      <circle cx="91" cy="105" r="8"/>
+      <circle cx="91" cy="149" r="8"/>
+      <circle cx="91" cy="193" r="8"/>
+    </g>
+    <path d="M145 87v124" stroke="#22D3EE" stroke-width="10" stroke-linecap="round"/>
+    <path d="m183 149 12 12 23-27" fill="none" stroke="#34D399" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  </g>
+
+  <text x="310" y="151" fill="#0F172A" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-4">PORT</text>
+  <text x="555" y="151" fill="#0E7490" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-4">GUARD</text>
+  <path d="M314 183h610" stroke="#CBD5E1" stroke-width="3"/>
+  <circle cx="319" cy="226" r="5" fill="#06B6D4"/>
+  <text x="339" y="235" fill="#475569" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="600" letter-spacing="4">LOCAL PORT VISIBILITY  /  INBOUND CONTROL</text>
+</svg>
