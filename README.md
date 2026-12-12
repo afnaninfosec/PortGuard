@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="portguard-logo.svg" alt="PortGuard logo" width="620">
+</p>
+
 # PortGuard
 
 PortGuard is a small Windows PowerShell utility for reviewing local listening ports and managing inbound rules in Windows Defender Firewall.
